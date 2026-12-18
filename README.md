@@ -1,1 +1,3 @@
-# Hermes
+# Hermes: GPU/FPGA inference dispatcher
+
+
