@@ -1,0 +1,20 @@
+# --- simulation outputs ---
+*_sim
+*.vcd
+
+# --- synthesis / place & route outputs ---
+*_log.txt
+systolic.json
+*_pnr.json
+
+# --- bitstreams ---
+*.fs
+*.asc
+*.bin
+
+# --- PnR views and reports ---
+placed.svg
+routed.svg
+report.json
+*_netlist.png
+*_netlist.dot
